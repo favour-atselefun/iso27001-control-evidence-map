@@ -1,0 +1,9 @@
+Control theme,What good looks like,Evidence an auditor asks for,Common finding
+Access control,Least-privilege access; joiner/mover/leaver process; periodic reviews,Dated access review records; leaver tickets showing same-day disable; approval records,Leaver accounts still active; reviews signed off without changes ever recorded
+Asset management,Inventory of devices/software with owners,Asset register reconciled to device management; disposal records,Unknown devices on network; spreadsheet years out of date
+Supplier security,Due diligence before onboarding; contracts with security clauses,Supplier questionnaires; DPAs; annual reassessment for critical suppliers,Critical supplier never assessed; contract silent on breach notification
+Incident management,Plan, roles, severity levels, lessons learned,Incident log; post-incident reviews; tabletop exercise records,Incidents handled by email with no log; no lessons learned
+Backup & recovery,Backups protected and restores tested,Backup success reports; dated restore test evidence,Backups running but restore never tested
+Awareness training,Role-based training with completion tracking,Completion reports; phishing simulation results,Training assigned but completion not chased
+Physical security,Controlled entry; clear desk; visitor process,Access logs; visitor records; spot-check notes,Shared door codes; visitors unescorted
+Change management,Changes approved, tested and reversible,Change tickets with approvals and back-out plans,Emergency changes never retrospectively approved
