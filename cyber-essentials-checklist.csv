@@ -1,0 +1,19 @@
+Cyber Essentials control,Readiness check,Evidence to gather,Fictional SME status,Priority
+Scope,Every device account and cloud service that touches company data is listed including personal devices used for work,Dated scope document signed off by a director,Directors' personal laptops originally excluded,High
+Firewalls,Default admin passwords changed on router/firewall,Change record with date,Default password still in use,High
+Firewalls,Admin interfaces not reachable from the internet,Configuration export or screenshot,Not checked,High
+Firewalls,Every inbound rule documented and justified; unused rules removed,Dated firewall rule list with owner per rule,Two unexplained port-forwarding rules,High
+Firewalls,Software firewall enabled on devices used outside the office,Device compliance report,Enabled by default; not verified centrally,Medium
+Secure configuration,Unused accounts and software removed,Build checklist plus account list per device,Three ex-staff local accounts present,High
+Secure configuration,Default passwords changed on devices and services,Change records,Mostly done; router missed,High
+Secure configuration,Auto-run/autoplay disabled,Policy setting screenshot,Not checked,Medium
+Secure configuration,Devices lock automatically after inactivity,Policy setting screenshot,Two laptops set to never lock,Medium
+Security update management,All software licensed and vendor-supported,Software inventory with versions,Unsupported office suite on two laptops,High
+Security update management,Automatic updates enabled where possible,Device compliance report,OS yes; applications inconsistent,Medium
+Security update management,Critical/high-risk updates installed within 14 days of release,Patch log with release and install dates,No log; patching ad hoc,High
+User access control,Unique named accounts; no shared logins,Account list reconciled to staff list,Shared admin login used by three people,High
+User access control,Leavers disabled promptly,Leaver tickets showing disable date,One leaver email account still active,High
+User access control,Admin accounts separate from daily accounts,Admin account list with owners,Not separated,Medium
+User access control,MFA enabled on cloud services where available,MFA enrolment report per service,Email yes; file storage no,High
+Malware protection,Anti-malware active and up to date on every in-scope device,Central dashboard export listing all devices,No central view of coverage,High
+Malware protection,Users cannot disable protection or install untrusted software,Policy setting screenshot,Not checked,Medium
